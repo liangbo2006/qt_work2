@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>industrial.ico</file>
+        <file>styles.qss</file>
+    </qresource>
+</RCC>

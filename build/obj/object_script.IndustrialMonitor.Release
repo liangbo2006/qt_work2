@@ -1,0 +1,15 @@
+../obj/qcustomplot.o
+../obj/main.o
+../obj/loginwindow.o
+../obj/mainwindow.o
+../obj/lowercomputer.o
+../obj/database.o
+../obj/webserver.o
+../obj/lowercomputerwindow.o
+../obj/moc_qcustomplot.o
+../obj/moc_loginwindow.o
+../obj/moc_mainwindow.o
+../obj/moc_lowercomputer.o
+../obj/moc_database.o
+../obj/moc_webserver.o
+../obj/moc_lowercomputerwindow.o

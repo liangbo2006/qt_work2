@@ -1,0 +1,113 @@
+/* 工业风格样式表 */
+QMainWindow {
+    background-color: #2b2b2b;
+    color: #ffffff;
+}
+
+QTabWidget::pane {
+    border: 1px solid #555;
+    background-color: #353535;
+}
+
+QTabWidget::tab-bar {
+    alignment: center;
+}
+
+QTabBar::tab {
+    background-color: #404040;
+    color: #cccccc;
+    padding: 8px 16px;
+    margin-right: 2px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+QTabBar::tab:selected {
+    background-color: #0078d7;
+    color: white;
+}
+
+QGroupBox {
+    font-weight: bold;
+    border: 1px solid #555;
+    border-radius: 5px;
+    margin-top: 1ex;
+    padding-top: 10px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top center;
+    padding: 0 8px;
+    background-color: #353535;
+    color: #00CED1;
+}
+
+QLCDNumber {
+    background-color: black;
+    color: #00FF00;
+    border: 1px solid #555;
+    border-radius: 3px;
+}
+
+QProgressBar {
+    border: 1px solid #555;
+    border-radius: 3px;
+    text-align: center;
+    color: white;
+}
+
+QProgressBar::chunk {
+    background-color: #0078d7;
+    border-radius: 2px;
+}
+
+QPushButton {
+    background-color: #404040;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 3px;
+    padding: 5px 10px;
+}
+
+QPushButton:hover {
+    background-color: #505050;
+}
+
+QPushButton:pressed {
+    background-color: #0078d7;
+}
+
+QTableWidget {
+    background-color: #353535;
+    color: white;
+    gridline-color: #555;
+    alternate-background-color: #404040;
+}
+
+QHeaderView::section {
+    background-color: #2F4F4F;
+    color: white;
+    padding: 5px;
+    border: none;
+}
+
+QLineEdit {
+    background-color: #404040;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 3px;
+    padding: 5px;
+}
+
+QLineEdit:focus {
+    border-color: #0078d7;
+}
+
+QDateTimeEdit {
+    background-color: #404040;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 3px;
+    padding: 5px;
+}
